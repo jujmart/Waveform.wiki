@@ -1,5 +1,5 @@
 # Feature List
-//(https://github.com/andru17urdna/Shuffled/wiki/Production)
+<!-- (https://github.com/andru17urdna/Shuffled/wiki/Production) -->
 
 # MVP
 * New account creation, login, and guest/demo login
