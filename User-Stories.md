@@ -21,10 +21,10 @@
     * I would like the information I put into the input fields to remain except for my password, so that I don't have to re-enter valid information
 
 ## Demo User
-* As an unregistered and unauthorized user, I would like an easy to find and clear button on both the `/signup` and `/login` pages to allow me to visit the site as a guest without signing up or logging in.
-  * When I'm on either the `/signup` or `/login` pages:
-    * I can click on a Demo User button to log me in and allow me access as a normal user.
-      * So that I can test the site's features and functionality without needing to stop and enter credentials.
+* As an unregistered and unauthorized user, I would like to have guest access without signing up or logging in.
+  * On the sign up and login pages:
+    * I can click on a Demo User button to log me in and allow me access as a normal user
+    * Once I am authorized as the Demo User, I have the full ability to test the site's features and functionality without entering credentials.
 
 ## Log Out
 * As a logged in user, I would like to be able to log out using an easy to find button on the navigation bar
