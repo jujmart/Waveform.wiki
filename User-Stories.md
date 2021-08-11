@@ -93,3 +93,52 @@
 - As a logged in user, I want to be able to delete my song by clicking a Delete button associated with the playlist anywhere that playlist appears.
   - When I'm on the `/playlists`, or `/playlists/:id` pages:
     - I can click "Delete" to permanently delete a playlist I have posted.
+
+### Continuous Play
+
+* As a logged in user, I want to be able to listen to music while browsing the site.
+  * When I'm on ANY page in the player I can see:
+    * Description:
+        1. The title of the song
+        2. The artist
+        3. The album
+    * Controls
+        1. Song skip
+        2. Song back
+        3. Song Pause
+
+            __BONUS__
+
+        4. Like button
+
+### Search
+* As a logged in _or_ logged out user, I want to be able to search for and see related content.
+  * When I'm using the search bar:
+    * I will see either a drop down to select what I want to search for:
+        1. Songs
+        2. Artists
+        3. Albums
+
+        __BONUS__
+
+        4. Users
+        5. Playlists
+    * Or I will be taken to a page that displays individual sections containing related searches for:
+        1. Songs
+        2. Artists
+        3. Albums
+
+        __BONUS__
+
+        4. Users
+        5. Playlists
+
+
+### Follows/Friends
+
+* As a logged in user, I want to be able to follow other users.
+  * When I follow a user:
+    * I can see their playlists on my home page
+    * I can see songs that they have listened to
+    * On my profile page I can see the users I have followed
+
