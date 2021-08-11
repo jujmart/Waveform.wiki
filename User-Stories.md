@@ -94,7 +94,7 @@
   - When I'm on the `/playlists`, or `/playlists/:id` pages:
     - I can click "Delete" to permanently delete a playlist I have posted.
 
-### Continuous Play
+## Continuous Play
 
 * As a logged in user, I want to be able to listen to music while browsing the site.
   * When I'm on ANY page in the player I can see:
@@ -111,7 +111,7 @@
 
         4. Like button
 
-### Search
+## Search
 * As a logged in _or_ logged out user, I want to be able to search for and see related content.
   * When I'm using the search bar:
     * I will see either a drop down to select what I want to search for:
@@ -134,7 +134,7 @@
         5. Playlists
 
 
-### Follows/Friends
+## Follows/Friends
 
 * As a logged in user, I want to be able to follow other users.
   * When I follow a user:
