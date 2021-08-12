@@ -1,1 +1,1 @@
-# Database Schema
+![Database Schema](/jujmart/Spot-A-Cloud/blob/main/Spot-A-Cloud_Database-Diagram.png?raw=true)
