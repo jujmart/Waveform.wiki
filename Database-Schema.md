@@ -101,7 +101,7 @@
 | column name     | data type     | details                             | key |
 | --------------- | ------------- | ----------------------------------- | --- |
 | id              | integer       | NOT NULL                            | PK  |
-| genreName       | varchar(25)   | NOT NULL                            |     |
+| genreName       | varchar(25)   | NOT NULL, UNIQUE                    |     |
 | createdAt       | timestampz    | NOT NULL, DEFAULT: NOW              |     |
 | updatedAt       | timestampz    | NOT NULL, DEFAULT: NOW              |     |
 ​
