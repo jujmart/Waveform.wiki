@@ -41,7 +41,7 @@
 | id              | integer       | NOT NULL                            | PK  |
 | userId          | integer       | NOT NULL                            | FK  |
 | title           | varchar(50)   | NOT NULL, INDEX                     |     |
-| description     | varchar       | NOT NULL                            |     |
+| description     | varchar       |                                     |     |
 | createdAt       | timestampz    | NOT NULL, DEFAULT: NOW              |     |
 | updatedAt       | timestampz    | NOT NULL, DEFAULT: NOW              |     |
 ​
@@ -65,8 +65,8 @@
 ## followers
 | column name     | data type     | details                             | key |
 | --------------- | ------------- | ----------------------------------- | --- |
-| userId          | integer       | NOT NULL                            | FK  |
-| followerId      | integer       | NOT NULL                            | FK  |
+| userId          | integer       | NOT NULL, COMPOSITE UNIQUE INDEX    | FK  |
+| followerId      | integer       | NOT NULL, COMPOSITE UNIQUE INDEX    | FK  |
 | createdAt       | timestampz    | NOT NULL, DEFAULT: NOW              |     |
 | updatedAt       | timestampz    | NOT NULL, DEFAULT: NOW              |     |
 ​
@@ -74,28 +74,28 @@
 - has single `users`
 
 ## playlist-follows
-| column name | data type | details | key |
-| ----------- | --------- | ------- | --- |
-| userId | integer | NOT NULL | |
-| playlistId | integer | NOT NULL | |
-| created_at | timestamp | NOT NULL | |
-| updated_at | timestamp | NOT NULL | |
+| column name     | data type     | details                             | key |
+| --------------- | ------------- | ----------------------------------- | --- |
+| userId          | integer       | NOT NULL, COMPOSITE UNIQUE INDEX    | FK  |
+| playlistId      | integer       | NOT NULL, COMPOSITE UNIQUE INDEX    | FK  |
+| createdAt       | timestampz    | NOT NULL, DEFAULT: NOW              |     |
+| updatedAt       | timestampz    | NOT NULL, DEFAULT: NOW              |     |
 ​
-### Sequelize Associations
-- belongsTo `users`
-- belongsTo `playlists`
+### SQLAlchemy Relationships
+- has single `users`
+- has single `playlists`
 
 ## song-genres
-| column name | data type | details | key |
-| ----------- | --------- | ------- | --- |
-| songId | integer | NOT NULL | |
-| genreId | integer | NOT NULL | |
-| created_at | timestamp | NOT NULL | |
-| updated_at | timestamp | NOT NULL | |
+| column name     | data type     | details                             | key |
+| --------------- | ------------- | ----------------------------------- | --- |
+| songId          | integer       | NOT NULL, COMPOSITE UNIQUE INDEX    | FK  |
+| genreId         | integer       | NOT NULL, COMPOSITE UNIQUE INDEX    | FK  |
+| createdAt       | timestampz    | NOT NULL, DEFAULT: NOW              |     |
+| updatedAt       | timestampz    | NOT NULL, DEFAULT: NOW              |     |
 ​
-### Sequelize Associations
-- belongsTo `songs`
-- belongsTo `genres`
+### SQLAlchemy Relationships
+- has single `songs`
+- has single `genres`
 
 ## genres
 | column name | data type | details | key |
