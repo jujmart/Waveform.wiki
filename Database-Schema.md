@@ -18,21 +18,21 @@
 
 ​
 ## songs
-| column name     | data type     | details                 | key |
-| --------------- | ------------- | ----------------------- | --- |
-| id              | integer       | NOT NULL                | PK  |
-| userId          | integer       | NOT NULL                | FK  |
-| songUrl | varchar(500) | NOT NULL | |
-| artist | varchar(50) | NOT NULL, default: "Unknown" | |
-| album | varchar(50) | NOT NULL, default: "Unknown" | |
-| title | varchar(50) | NOT NULL | |
-| created_at | timestamp | NOT NULL | |
-| updated_at | timestamp | NOT NULL | |
+| column name     | data type     | details                             | key |
+| --------------- | ------------- | ----------------------------------- | --- |
+| id              | integer       | NOT NULL                            | PK  |
+| userId          | integer       | NOT NULL                            | FK  |
+| songUrl         | varchar(500)  | NOT NULL                            |     |
+| artist          | varchar(50)   | NOT NULL, DEFAULT: "Unknown", INDEX |     |
+| album           | varchar(50)   | NOT NULL, DEFAULT: "Unknown", INDEX |     |
+| title           | varchar(50)   | NOT NULL, INDEX                     |     |
+| createdAt       | timestampz    | NOT NULL, DEFAULT: NOW              |     |
+| updatedAt       | timestampz    | NOT NULL, DEFAULT: NOW              |     |
 ​
-### Sequelize Associations
-- belongsTo `users`
-- hasMany `playlist-songs`
-- hasMany `song-genres`
+### SQLAlchemy Relationships
+- has single `users`
+- has multiple `playlist-songs`
+- has multiple `song-genres`
 
 ​
 ## playlists
