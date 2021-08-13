@@ -9,4 +9,4 @@
 ## Playlist
 ![PLAYLIST](https://i.imgur.com/Ud4xYMh.png)
 ## Profile
-![PROFILE](https://i.imgur.com/ReCTfxg.png)
+![PROFILE](https://i.imgur.com/xCjWcMs.png)
