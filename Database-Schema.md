@@ -1,27 +1,27 @@
 ![Database Schema](/jujmart/Spot-A-Cloud/blob/main/Wiki-Documentation-Support/Spot-A-Cloud_Database-Diagram2.png?raw=true)
 
 ## users 
-| column name | data type | details | key |
-| ----------- | --------- | ------- | --- |
-| id | integer | NOT NULL | PK |
-| username | varchar | NOT NULL | |
-| email | varchar | NOT NULL, UNIQUE | |
-| hashedPassword | varchar | NOT NULL | |
-| created_at | timestamp | NOT NULL | |
-| updated_at | timestamp | NOT NULL | |
+| column name     | data type     | details                 | key |
+| --------------- | ------------- | ----------------------- | --- |
+| id              | integer       | NOT NULL                | PK  |
+| username        | varchar(30)   | NOT NULL, UNIQUE        |     |
+| email           | varchar(256)  | NOT NULL, UNIQUE        |     |
+| hashedPassword  | binary string | NOT NULL                |     |
+| createdAt       | timestampz    | NOT NULL, DEFAULT: NOW  |     |
+| updatedAt       | timestampz    | NOT NULL, DEFAULT: NOW  |     |
 ​
-### Sequelize Associations
-- hasMany `playlists`
-- hasMany `followers`
-- hasMany `playlist-follows`
-- hasMany `songs`
+### SQLAlchemy Relationships
+- has multiple `playlists`
+- has multiple `followers`
+- has multiple `playlist-follows`
+- has multiple `songs`
 
 ​
 ## songs
-| column name | data type | details | key |
-| ----------- | --------- | ------- | --- |
-| id | integer | NOT NULL | PK |
-| userId | integer | NOT NULL| |
+| column name     | data type     | details                 | key |
+| --------------- | ------------- | ----------------------- | --- |
+| id              | integer       | NOT NULL                | PK  |
+| userId          | integer       | NOT NULL                | FK  |
 | songUrl | varchar(500) | NOT NULL | |
 | artist | varchar(50) | NOT NULL, default: "Unknown" | |
 | album | varchar(50) | NOT NULL, default: "Unknown" | |
@@ -97,7 +97,7 @@
 - belongsTo `songs`
 - belongsTo `genres`
 
-## genre
+## genres
 | column name | data type | details | key |
 | ----------- | --------- | ------- | --- |
 | id | integer | NOT NULL | |
