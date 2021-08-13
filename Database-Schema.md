@@ -63,15 +63,15 @@
 - has single `playlists`
 
 ## followers
-| column name | data type | details | key |
-| ----------- | --------- | ------- | --- |
-| userId | integer | NOT NULL | |
-| followerId | integer | NOT NULL | |
-| created_at | timestamp | NOT NULL | |
-| updated_at | timestamp | NOT NULL | |
+| column name     | data type     | details                             | key |
+| --------------- | ------------- | ----------------------------------- | --- |
+| userId          | integer       | NOT NULL                            | FK  |
+| followerId      | integer       | NOT NULL                            | FK  |
+| createdAt       | timestampz    | NOT NULL, DEFAULT: NOW              |     |
+| updatedAt       | timestampz    | NOT NULL, DEFAULT: NOW              |     |
 ​
-### Sequelize Associations
-- belongsTo `users`
+### SQLAlchemy Relationships
+- has single `users`
 
 ## playlist-follows
 | column name | data type | details | key |
