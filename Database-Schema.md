@@ -40,7 +40,7 @@
 | --------------- | ------------- | ----------------------------------- | --- |
 | id              | integer       | NOT NULL                            | PK  |
 | userId          | integer       | NOT NULL                            | FK  |
-| title           | varchar(50)   | NOT NULL                            |     |
+| title           | varchar(50)   | NOT NULL, INDEX                     |     |
 | description     | varchar       | NOT NULL                            |     |
 | createdAt       | timestampz    | NOT NULL, DEFAULT: NOW              |     |
 | updatedAt       | timestampz    | NOT NULL, DEFAULT: NOW              |     |
@@ -51,16 +51,16 @@
 - has multiple `playlist-songs`
 ​
 ## playlist-songs
-| column name | data type | details | key |
-| ----------- | --------- | ------- | --- |
-| songId | integer | NOT NULL | |
-| playlistId | integer | NOT NULL | |
-| created_at | timestamp | NOT NULL | |
-| updated_at | timestamp | NOT NULL | |
+| column name     | data type     | details                             | key |
+| --------------- | ------------- | ----------------------------------- | --- |
+| songId          | integer       | NOT NULL, COMPOSITE UNIQUE INDEX    | FK  |
+| playlistId      | integer       | NOT NULL, COMPOSITE UNIQUE INDEX    | FK  |
+| createdAt       | timestampz    | NOT NULL, DEFAULT: NOW              |     |
+| updatedAt       | timestampz    | NOT NULL, DEFAULT: NOW              |     |
 ​
-### Sequelize Associations
-- belongsTo `songs`
-- belongsTo `playlists`
+### SQLAlchemy Relationships
+- has single `songs`
+- has single `playlists`
 
 ## followers
 | column name | data type | details | key |
