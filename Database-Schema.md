@@ -98,12 +98,12 @@
 - has single `genres`
 
 ## genres
-| column name | data type | details | key |
-| ----------- | --------- | ------- | --- |
-| id | integer | NOT NULL | |
-| genreName | varchar(25) | NOT NULL | |
-| created_at | timestamp | NOT NULL | |
-| updated_at | timestamp | NOT NULL | |
+| column name     | data type     | details                             | key |
+| --------------- | ------------- | ----------------------------------- | --- |
+| id              | integer       | NOT NULL                            | PK  |
+| genreName       | varchar(25)   | NOT NULL                            |     |
+| createdAt       | timestampz    | NOT NULL, DEFAULT: NOW              |     |
+| updatedAt       | timestampz    | NOT NULL, DEFAULT: NOW              |     |
 ​
-### Sequelize Associations
-- hasMany `song-genres`
+### SQLAlchemy Relationships
+- has multiple `song-genres`
