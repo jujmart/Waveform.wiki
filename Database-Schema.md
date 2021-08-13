@@ -11,6 +11,10 @@
 | updated_at | timestamp | NOT NULL | |
 ​
 ### Sequelize Associations
+- hasMany `playlists`
+- hasMany `followers`
+- hasMany `playlist-follows`
+- hasMany `songs`
 
 ​
 ## songs
@@ -26,7 +30,9 @@
 | updated_at | timestamp | NOT NULL | |
 ​
 ### Sequelize Associations
-- belongsTo `Users`
+- belongsTo `users`
+- hasMany `playlist-songs`
+- hasMany `song-genres`
 
 ​
 ## playlists
@@ -42,17 +48,19 @@
 ### Sequelize Associations
 - belongsTo `users`
 - hasMany `playlist-follows`
+- hasMany `playlist-songs`
 ​
 ## playlist-songs
 | column name | data type | details | key |
 | ----------- | --------- | ------- | --- |
 | songId | integer | NOT NULL | |
 | playlistId | integer | NOT NULL | |
-| userId | integer | NOT NULL | FK |
 | created_at | timestamp | NOT NULL | |
 | updated_at | timestamp | NOT NULL | |
 ​
 ### Sequelize Associations
+- belongsTo `songs`
+- belongsTo `playlists`
 
 ## followers
 | column name | data type | details | key |
@@ -63,6 +71,7 @@
 | updated_at | timestamp | NOT NULL | |
 ​
 ### Sequelize Associations
+- belongsTo `users`
 
 ## playlist-follows
 | column name | data type | details | key |
@@ -73,6 +82,8 @@
 | updated_at | timestamp | NOT NULL | |
 ​
 ### Sequelize Associations
+- belongsTo `users`
+- belongsTo `playlists`
 
 ## song-genres
 | column name | data type | details | key |
@@ -83,6 +94,8 @@
 | updated_at | timestamp | NOT NULL | |
 ​
 ### Sequelize Associations
+- belongsTo `songs`
+- belongsTo `genres`
 
 ## genre
 | column name | data type | details | key |
@@ -93,3 +106,4 @@
 | updated_at | timestamp | NOT NULL | |
 ​
 ### Sequelize Associations
+- hasMany `song-genres`
