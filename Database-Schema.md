@@ -7,6 +7,7 @@
 | username        | varchar(30)   | NOT NULL, UNIQUE        |     |
 | email           | varchar(256)  | NOT NULL, UNIQUE        |     |
 | hashedPassword  | binary string | NOT NULL                |     |
+| profilePhotoUrl | varchar(500)  |                         |     |
 | createdAt       | timestampz    | NOT NULL, DEFAULT: NOW  |     |
 | updatedAt       | timestampz    | NOT NULL, DEFAULT: NOW  |     |
 ​
@@ -25,6 +26,7 @@
 | songUrl         | varchar(500)  | NOT NULL                            |     |
 | artist          | varchar(50)   | NOT NULL, DEFAULT: "Unknown", INDEX |     |
 | album           | varchar(50)   | NOT NULL, DEFAULT: "Unknown", INDEX |     |
+| albumImageUrl   | varchar(500)  | NOT NULL, DEFAULT: "BlankImage.png" |     |
 | title           | varchar(50)   | NOT NULL, INDEX                     |     |
 | createdAt       | timestampz    | NOT NULL, DEFAULT: NOW              |     |
 | updatedAt       | timestampz    | NOT NULL, DEFAULT: NOW              |     |
