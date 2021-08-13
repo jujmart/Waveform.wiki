@@ -6,3 +6,7 @@
 ![SEARCH Before](https://i.imgur.com/kCJVuy3.png)
 ## Search After
 ![SEARCH After](https://i.imgur.com/dRNnDCj.png)
+## Playlist
+![PLAYLIST](https://i.imgur.com/Ud4xYMh.png)
+## Profile
+![PROFILE](https://i.imgur.com/ReCTfxg.png)
