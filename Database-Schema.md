@@ -11,9 +11,7 @@
 | updated_at | timestamp | NOT NULL | |
 ​
 ### Sequelize Associations
-- hasMany `Stores`
-- hasMany `Cards`
-- hasMany `Checkins`
+
 ​
 ## songs
 | column name | data type | details | key |
@@ -45,16 +43,53 @@
 - belongsTo `users`
 - hasMany `playlist-follows`
 ​
-## Checkin
+## playlist-songs
 | column name | data type | details | key |
 | ----------- | --------- | ------- | --- |
-| id | integer | NOT NULL | PK |
-| comments | text | NULL | |
+| songId | integer | NOT NULL | |
+| playlistId | integer | NOT NULL | |
 | userId | integer | NOT NULL | FK |
-| deckId | integer | NOT NULL | FK |
 | created_at | timestamp | NOT NULL | |
 | updated_at | timestamp | NOT NULL | |
 ​
 ### Sequelize Associations
-- belongsTo `Users`
-- belongsTo `Cards`
+
+## followers
+| column name | data type | details | key |
+| ----------- | --------- | ------- | --- |
+| userId | integer | NOT NULL | |
+| followerId | integer | NOT NULL | |
+| created_at | timestamp | NOT NULL | |
+| updated_at | timestamp | NOT NULL | |
+​
+### Sequelize Associations
+
+## playlist-follows
+| column name | data type | details | key |
+| ----------- | --------- | ------- | --- |
+| userId | integer | NOT NULL | |
+| playlistId | integer | NOT NULL | |
+| created_at | timestamp | NOT NULL | |
+| updated_at | timestamp | NOT NULL | |
+​
+### Sequelize Associations
+
+## song-genres
+| column name | data type | details | key |
+| ----------- | --------- | ------- | --- |
+| songId | integer | NOT NULL | |
+| genreId | integer | NOT NULL | |
+| created_at | timestamp | NOT NULL | |
+| updated_at | timestamp | NOT NULL | |
+​
+### Sequelize Associations
+
+## genre
+| column name | data type | details | key |
+| ----------- | --------- | ------- | --- |
+| id | integer | NOT NULL | |
+| genreName | varchar(25) | NOT NULL | |
+| created_at | timestamp | NOT NULL | |
+| updated_at | timestamp | NOT NULL | |
+​
+### Sequelize Associations
