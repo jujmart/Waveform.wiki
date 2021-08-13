@@ -36,19 +36,19 @@
 
 ​
 ## playlists
-| column name | data type | details | key |
-| ----------- | --------- | ------- | --- |
-| id | integer | NOT NULL | PK |
-| userId | integer | NOT NULL | |
-| title | varchar(50) | NOT NULL | |
-| description | varchar | NOT NULL | FK |
-| created_at | timestamp | NOT NULL | |
-| updated_at | timestamp | NOT NULL | |
+| column name     | data type     | details                             | key |
+| --------------- | ------------- | ----------------------------------- | --- |
+| id              | integer       | NOT NULL                            | PK  |
+| userId          | integer       | NOT NULL                            | FK  |
+| title           | varchar(50)   | NOT NULL                            |     |
+| description     | varchar       | NOT NULL                            |     |
+| createdAt       | timestampz    | NOT NULL, DEFAULT: NOW              |     |
+| updatedAt       | timestampz    | NOT NULL, DEFAULT: NOW              |     |
 ​
-### Sequelize Associations
-- belongsTo `users`
-- hasMany `playlist-follows`
-- hasMany `playlist-songs`
+### SQLAlchemy Relationships
+- has single `users`
+- has multiple `playlist-follows`
+- has multiple `playlist-songs`
 ​
 ## playlist-songs
 | column name | data type | details | key |
