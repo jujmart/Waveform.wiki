@@ -1,15 +1,15 @@
 ![Database Schema](/jujmart/Spot-A-Cloud/blob/main/Wiki-Documentation-Support/Spot-A-Cloud_Database-Diagram.png?raw=true)
 
 ## users 
-| column name     | data type     | details                 | key |
-| --------------- | ------------- | ----------------------- | --- |
-| id              | integer       | NOT NULL                | PK  |
-| username        | varchar(30)   | NOT NULL, UNIQUE        |     |
-| email           | varchar(256)  | NOT NULL, UNIQUE        |     |
-| hashedPassword  | binary string | NOT NULL                |     |
-| profilePhotoUrl | varchar(500)  |                         |     |
-| createdAt       | timestampz    | NOT NULL, DEFAULT: NOW  |     |
-| updatedAt       | timestampz    | NOT NULL, DEFAULT: NOW  |     |
+| column name     | data type     | details                             | key |
+| --------------- | ------------- | ----------------------------------- | --- |
+| id              | integer       | NOT NULL                            | PK  |
+| username        | varchar(30)   | NOT NULL, UNIQUE                    |     |
+| email           | varchar(256)  | NOT NULL, UNIQUE                    |     |
+| hashedPassword  | binary string | NOT NULL                            |     |
+| profilePhotoUrl | varchar(500)  | NOT NULL, DEFAULT: "UnknownUser.png"|     |
+| createdAt       | timestampz    | NOT NULL, DEFAULT: NOW              |     |
+| updatedAt       | timestampz    | NOT NULL, DEFAULT: NOW              |     |
 ​
 ### SQLAlchemy Relationships
 - has multiple `playlists`
