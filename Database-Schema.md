@@ -57,8 +57,6 @@
 | --------------- | ------------- | ----------------------------------- | --- |
 | songId          | integer       | NOT NULL, COMPOSITE UNIQUE INDEX    | FK  |
 | playlistId      | integer       | NOT NULL, COMPOSITE UNIQUE INDEX    | FK  |
-| createdAt       | timestampz    | NOT NULL, DEFAULT: NOW              |     |
-| updatedAt       | timestampz    | NOT NULL, DEFAULT: NOW              |     |
 ​
 ### SQLAlchemy Relationships
 - has single `songs`
@@ -69,8 +67,6 @@
 | --------------- | ------------- | ----------------------------------- | --- |
 | userId          | integer       | NOT NULL, COMPOSITE UNIQUE INDEX    | FK  |
 | followerId      | integer       | NOT NULL, COMPOSITE UNIQUE INDEX    | FK  |
-| createdAt       | timestampz    | NOT NULL, DEFAULT: NOW              |     |
-| updatedAt       | timestampz    | NOT NULL, DEFAULT: NOW              |     |
 ​
 ### SQLAlchemy Relationships
 - has single `users`
@@ -80,8 +76,6 @@
 | --------------- | ------------- | ----------------------------------- | --- |
 | userId          | integer       | NOT NULL, COMPOSITE UNIQUE INDEX    | FK  |
 | playlistId      | integer       | NOT NULL, COMPOSITE UNIQUE INDEX    | FK  |
-| createdAt       | timestampz    | NOT NULL, DEFAULT: NOW              |     |
-| updatedAt       | timestampz    | NOT NULL, DEFAULT: NOW              |     |
 ​
 ### SQLAlchemy Relationships
 - has single `users`
@@ -92,8 +86,6 @@
 | --------------- | ------------- | ----------------------------------- | --- |
 | songId          | integer       | NOT NULL, COMPOSITE UNIQUE INDEX    | FK  |
 | genreId         | integer       | NOT NULL, COMPOSITE UNIQUE INDEX    | FK  |
-| createdAt       | timestampz    | NOT NULL, DEFAULT: NOW              |     |
-| updatedAt       | timestampz    | NOT NULL, DEFAULT: NOW              |     |
 ​
 ### SQLAlchemy Relationships
 - has single `songs`
